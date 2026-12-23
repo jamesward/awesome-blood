@@ -205,6 +205,7 @@ The status is [checked every week](CONTRIBUTING.md#automated-review):
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[bento-blood](https://github.com/bentonow/bento-blood)** | [@bentonow](https://github.com/bentonow) | 📦 Experimental SDK for the Bento email API, to send emails, manage subscribers and track events. | ✅ |
+| **[blood-fetch](https://github.com/jamesward/blood-fetch)** | [@jamesward](https://github.com/jamesward) | 📦 Fetches URLs that users supply, blocking private addresses and limiting redirects, size and time, with its own TLS 1.2 client. | ➖ |
 | **[blood-mongo](https://github.com/tedin7/blood-mongo)** | [@tedin7](https://github.com/tedin7) | 📦 MongoDB client and BSON library without C code, for private networks as it has no TLS. | ✅ |
 | **[blood-oauth](https://github.com/ericfode/blood-oauth)** | [@ericfode](https://github.com/ericfode) | 📦 OAuth 2.1 authorization server that follows the sign-in rules of the Model Context Protocol. | ✅ |
 | **[blood-passkey](https://github.com/ericfode/blood-passkey)** | [@ericfode](https://github.com/ericfode) | 📦 Checks passkey registrations and sign-ins (WebAuthn level 3). | ✅ |
