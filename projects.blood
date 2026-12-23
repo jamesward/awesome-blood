@@ -1150,6 +1150,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🛒"
             projects: [
                 Project {
+                    name: "blood-feed"
+                    url: "https://github.com/jamesward/blood-feed"
+                    kind: .Package
+                    about: "Reads RSS and Atom feeds into items with plain-text fields and parsed dates."
+                },
+                Project {
                     name: "artery"
                     url: "https://github.com/DavideCarvalho/artery"
                     kind: .Package
