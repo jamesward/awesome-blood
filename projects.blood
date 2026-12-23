@@ -1150,6 +1150,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🛒"
             projects: [
                 Project {
+                    name: "blood-html"
+                    url: "https://github.com/jamesward/blood-html"
+                    kind: .Package
+                    about: "Turns HTML into the text a reader sees, decodes character references and reads start tags."
+                },
+                Project {
                     name: "artery"
                     url: "https://github.com/DavideCarvalho/artery"
                     kind: .Package
