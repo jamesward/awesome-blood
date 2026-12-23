@@ -166,6 +166,7 @@ The status is [checked every week](CONTRIBUTING.md#automated-review):
 | **[blood-mcp](https://github.com/ericfode/blood-mcp)** | [@ericfode](https://github.com/ericfode) | 📦 Model Context Protocol servers and clients over HTTP, with input schemas made from Blood types. | ✅ |
 | **[bloodborne](https://github.com/sxnzs/bloodborne)** | [@sxnzs](https://github.com/sxnzs) | 💻 Terminal coding agent, ported from Pi and compatible with its profiles and sessions. | ✅ |
 | **[bloodgraph](https://github.com/oieduardorabelo/bloodgraph)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Early workflow runtime inspired by LangGraph that saves every step to survive crashes. | ✅ |
+| **[jamesward/blood-mcp](https://github.com/jamesward/blood-mcp)** | [@jamesward](https://github.com/jamesward) | 📦 Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization. | ➖ |
 | **[mcp-blood](https://github.com/phil65/mcp-blood)** | [@phil65](https://github.com/phil65) | 📦 Experimental Model Context Protocol servers and clients, over stdio and HTTP. | ✅ |
 | **[mcp-blood-sdk](https://github.com/reality-tunnel/mcp-blood-sdk)** | [@reality-tunnel](https://github.com/reality-tunnel) | 📦 Model Context Protocol SDK for servers and clients, with the Tasks and Events extensions and OAuth. | ✅ |
 | **[odst](https://github.com/jackbisceglia/odst)** | [@jackbisceglia](https://github.com/jackbisceglia) | 💻 Early engine that runs coding agent sessions and lets you follow them from several clients. | ✅ |

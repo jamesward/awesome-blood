@@ -1036,6 +1036,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🤖"
             projects: [
                 Project {
+                    name: "jamesward/blood-mcp"
+                    url: "https://github.com/jamesward/blood-mcp"
+                    kind: .Package
+                    about: "Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization."
+                },
+                Project {
                     name: "bctx"
                     url: "https://github.com/saadel/bctx"
                     kind: .Program
